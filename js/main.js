@@ -131,21 +131,6 @@ themeToggle.addEventListener("click", () => {
     }
 });
 
-
-// Dynamic greeting
-
-const greeting = document.querySelector("#greeting");
-const hour = new Date().getHours();
-
-if (hour >= 5 && hour < 12) {
-    greeting.textContent = "صباح الإبداع، أهلًا بك في عالمي الرقمي";
-} else if (hour >= 12 && hour < 18) {
-    greeting.textContent = "مساء الإنجاز، أهلًا بك في عالمي الرقمي";
-} else {
-    greeting.textContent = "مساء الأفكار، أهلًا بك في عالمي الرقمي";
-}
-
-
 // Back to top
 
 const backToTop = document.querySelector("#back-to-top");
