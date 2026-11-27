@@ -88,7 +88,7 @@ filterButtons.forEach(button => {
         renderProjects(filteredProjects);
     });
 });
-
+renderProjects(projects);
 
 // Light and dark mode
 
